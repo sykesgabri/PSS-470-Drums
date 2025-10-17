@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DecentSampler minVersion="1.0">
+  <effects>
+    <effect type="gain" /> 
+    <effect type="reverb" />
+  </effects>
+  <ui bgImage="Images/background.jpg" coverArt="Images/cover-art.jpg" width="812" height="375">
+    <tab name="main">
+      <labeled-knob x="50" y="50" label="Gain" type="float" minValue="-24" maxValue="24" value="0">
+        <binding type="effect" level="instrument" position="0" parameter="LEVEL" />
+      </labeled-knob>
+      <labeled-knob x="650" y="50" label="Reverb" type="float" minValue="0" maxValue="1" value="0">
+        <binding type="effect" level="instrument" position="2" parameter="FX_REVERB_WET_LEVEL" />
+      </labeled-knob>
+    </tab>
+    <keyboard>
+      <color loNote="36" hiNote="38" color="FF07EDD9" />
+      <color loNote="42" hiNote="43" color="FF07EDD9" />
+      <color loNote="0" hiNote="127" color="FF000000" />
+    </keyboard>
+  </ui>
+  <groups>
+    <group>
+      <sample rootNote="36" hiNote="36" loNote="36" path="Samples/Kick.wav" />
+      <sample rootNote="37" hiNote="37" loNote="37" path="Samples/Tom.wav" />
+      <sample rootNote="38" hiNote="38" loNote="38" path="Samples/Snare.wav" />
+      <sample rootNote="42" hiNote="42" loNote="42" path="Samples/Hat.wav" />
+      <sample rootNote="43" hiNote="43" loNote="43" path="Samples/Ride.wav" />
+    </group>
+  </groups>
+</DecentSampler>
